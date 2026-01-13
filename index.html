@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>cipher dot — Series, Movies & Computer Accessories</title>
+  <meta name="description" content="cipher dot — Stream top series & movies and shop computer accessories. Mobile-first landing page in red, black and orange." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#home" class="logo">cipher<span class="dot">.</span>dot</a>
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#series">Series</a>
+        <a href="#movies">Movies</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <h1>Your hub for top Series, Movies & Computer Gear</h1>
+          <p>Curated content and accessories for every kind of viewer and creator — fast, sleek, and built for phones.</p>
+          <p class="hero-ctas">
+            <a href="#series" class="btn btn-primary">Explore Series</a>
+            <a href="#accessories" class="btn btn-outline">Shop Accessories</a>
+          </p>
+        </div>
+        <div class="hero-art">
+          <img src="images/hero.svg" alt="Streaming and gadgets illustration" />
+        </div>
+      </div>
+    </section>
+
+    <section id="series" class="section container">
+      <header class="section-header">
+        <h2>Top Series 🔥</h2>
+        <p>Hand-picked episodes and seasons for every mood.</p>
+      </header>
+      <div class="cards">
+        <article class="card">
+          <img src="images/series1.svg" alt="Series poster placeholder" />
+          <h3>Thriller Nights</h3>
+          <p>Binge-worthy plot twists and rating 4.8/5.</p>
+          <a class="btn-small" href="#">View</a>
+        </article>
+        <article class="card">
+          <img src="images/series2.svg" alt="Series poster placeholder" />
+          <h3>City Lives</h3>
+          <p>Character-driven stories. New season out now.</p>
+          <a class="btn-small" href="#">View</a>
+        </article>
+        <article class="card">
+          <img src="images/series3.svg" alt="Series poster placeholder" />
+          <h3>Animated Joy</h3>
+          <p>Family-friendly shows to watch together.</p>
+          <a class="btn-small" href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="movies" class="section alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Featured Movies 🎬</h2>
+          <p>New releases and timeless classics, ready to stream.</p>
+        </header>
+        <div class="horizontal-scroll">
+          <article class="movie-card">
+            <img src="images/movie1.svg" alt="Movie poster placeholder" />
+            <h3>Spacebound</h3>
+            <p>Visual spectacle and deep story.</p>
+            <a class="btn-small" href="#">Watch</a>
+          </article>
+          <article class="movie-card">
+            <img src="images/movie2.svg" alt="Movie poster placeholder" />
+            <h3>Heartlines</h3>
+            <p>A moving drama with brilliant acting.</p>
+            <a class="btn-small" href="#">Watch</a>
+          </article>
+          <article class="movie-card">
+            <img src="images/movie3.svg" alt="Movie poster placeholder" />
+            <h3>RacerX</h3>
+            <p>High-speed thrill ride for adrenaline fans.</p>
+            <a class="btn-small" href="#">Watch</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="accessories" class="section container">
+      <header class="section-header">
+        <h2>Computer Accessories 🖱️</h2>
+        <p>Quality gear to power your streaming and work setup.</p>
+      </header>
+      <div class="product-grid">
+        <div class="product">
+          <img src="images/accessory1.svg" alt="Mechanical keyboard placeholder" />
+          <h3>Pro Mechanical Keyboard</h3>
+          <p>RGB, tactile switches, compact layout.</p>
+          <div class="price-row">
+            <strong>$129</strong>
+            <a class="btn-small" href="#">Buy</a>
+          </div>
+        </div>
+        <div class="product">
+          <img src="images/accessory2.svg" alt="Gaming mouse placeholder" />
+          <h3>Precision Mouse</h3>
+          <p>High DPI, ergonomic shape for long sessions.</p>
+          <div class="price-row">
+            <strong>$59</strong>
+            <a class="btn-small" href="#">Buy</a>
+          </div>
+        </div>
+        <div class="product">
+          <img src="images/accessory3.svg" alt="USB-C hub placeholder" />
+          <h3>USB-C Hub</h3>
+          <p>Expand ports quickly with solid build quality.</p>
+          <div class="price-row">
+            <strong>$39</strong>
+            <a class="btn-small" href="#">Buy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact container">
+      <header class="section-header">
+        <h2>Contact & Newsletter ✉️</h2>
+        <p>Sign up to hear about new drops and releases.</p>
+      </header>
+      <form class="newsletter" action="#" onsubmit="return false">
+        <input type="email" placeholder="Your email" aria-label="Email address" required />
+        <button class="btn-primary" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <strong>cipher dot</strong> — Series, Movies & Accessories</p>
+      <small>Designed for mobile • Colors: <span class="chip red">Red</span> <span class="chip black">Black</span> <span class="chip">Orange</span></small>
+    </div>
+  </footer>
+
+  <div class="mobile-buy-bar" id="buyBar" aria-hidden="true">
+    <div class="buy-inner container">
+      <div class="buy-text">Get the latest accessories</div>
+      <button class="btn-primary buy-btn" id="openAccessories">Shop Accessories</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" aria-hidden="true" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

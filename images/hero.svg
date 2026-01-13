@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="100%" height="100%" fill="#fff8e1" rx="20"/>
+  <g transform="translate(30,60)">
+    <rect x="0" y="0" width="320" height="200" rx="14" fill="#ff6a00" opacity="0.95"/>
+    <rect x="50" y="40" width="220" height="120" rx="10" fill="#ff2d2d"/>
+    <text x="30" y="150" font-size="20" font-family="Arial" fill="#111">Streaming + Gear</text>
+  </g>
+</svg>
